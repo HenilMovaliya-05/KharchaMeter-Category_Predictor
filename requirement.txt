@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+tensorflow
+numpy
+pandas
+joblib
+websocket-client

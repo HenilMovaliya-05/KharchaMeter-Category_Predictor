@@ -1,0 +1,5 @@
+"id","user_id","type","name","bank_name","icon","color","credit_limit","current_balance","last_4_digits","created_at","updated_at"
+"1","1","SALARY","HDFC Salary A/C","HDFC Bank","","#4CAF50","0.0","45230.0","1234","2025-11-15 12:41:23","2025-11-15 12:41:23"
+"2","1","CREDIT_CARD","Amex Gold","American Express","","#FF5722","150000.0","0.0","5678","2025-11-15 12:41:23","2025-11-15 12:41:23"
+"3","1","SAVINGS","SBI Savings","State Bank of India","","#2196F3","0.0","125000.0","9012","2025-11-15 12:41:23","2025-11-15 12:41:23"
+"4","1","CASH","Wallet Cash","","","#9E9E9E","0.0","3500.0","","2025-11-15 12:41:23","2025-11-15 12:41:23"
