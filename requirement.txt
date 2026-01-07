@@ -1,6 +1,7 @@
 fastapi
 uvicorn
 tensorflow
+scikit-learn
 numpy
 pandas
 joblib
