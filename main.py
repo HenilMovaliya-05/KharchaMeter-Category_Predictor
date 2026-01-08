@@ -183,7 +183,7 @@
 # #         }
 
 # #     except Exception as e:
-# #         # 🔥 CRITICAL: expose real error
+# #         #  CRITICAL: expose real error
 # #         return {
 # #             "error": "Internal prediction error",
 # #             "details": str(e)
@@ -265,7 +265,7 @@
 # with open(VOCAB_PATH, "r", encoding="utf-8") as f:
 #     vocab = json.load(f)
 
-# print("✅ Loaded text vocabulary, size =", len(vocab))
+# print(" Loaded text vocabulary, size =", len(vocab))
 
 # # Rebuild vectorizer (exact same config as training)
 # text_vectorizer = tf.keras.layers.TextVectorization(
